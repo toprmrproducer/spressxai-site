@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /gallery.html
+Sitemap: https://toprmrproducer.github.io/spressxai-site/sitemap.xml
