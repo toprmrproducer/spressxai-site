@@ -13,3 +13,4 @@ The service ledger adapts the [21st.dev Editorial service list](https://21st.dev
 - Site generator: tools/build_site.py builds index.html, 200 posts in public/blog (100 industry guides from posts_a/posts_b, 100 city and query pages from data_new.py), blog index, location hubs, sitemap.xml, robots.txt. Every post gets one unique Muse image (public/art/posts, thumbs in art/gallery, list in tools/images.json). Run `SITE_BASE=https://spressxai.com python3 tools/build_site.py` for the final domain. Never hand-edit generated HTML.
 - Design: cofounder.co-style full-bleed pixel-art scenes, glass pill nav, one stylesheet public/site.css.
 - Deploy: GitHub Pages from main, public/ published by .github/workflows/pages.yml. Repo toprmrproducer/spressxai-site.
+- originals/: the 200 full-resolution Muse PNGs (not published to Pages; site uses compressed webp in public/art).
