@@ -1,0 +1,1002 @@
+[
+{
+"id": "SX-003",
+"folder": "chat",
+"alt": "The evening counter"
+},
+{
+"id": "SX-014",
+"folder": "chat",
+"alt": "Two steps to a slot"
+},
+{
+"id": "SX-023",
+"folder": "chat",
+"alt": "Seedlings await pickup"
+},
+{
+"id": "SX-034",
+"folder": "chat",
+"alt": "After the last class"
+},
+{
+"id": "SX-043",
+"folder": "chat",
+"alt": "The second shift"
+},
+{
+"id": "SX-053",
+"folder": "chat",
+"alt": "A message under the arcade"
+},
+{
+"id": "SX-062",
+"folder": "chat",
+"alt": "The order window"
+},
+{
+"id": "SX-072",
+"folder": "chat",
+"alt": "One reminder on the sill"
+},
+{
+"id": "SX-082",
+"folder": "chat",
+"alt": "A reply from the back room"
+},
+{
+"id": "SX-092",
+"folder": "chat",
+"alt": "Pickup is confirmed"
+},
+{
+"id": "SX-103",
+"folder": "chat",
+"alt": "The batch roster at dusk"
+},
+{
+"id": "SX-113",
+"folder": "chat",
+"alt": "Answer behind the shop grille"
+},
+{
+"id": "SX-123",
+"folder": "chat",
+"alt": "The farmer s message by the culvert"
+},
+{
+"id": "SX-133",
+"folder": "chat",
+"alt": "The receipt tube at the lab"
+},
+{
+"id": "SX-143",
+"folder": "chat",
+"alt": "The green desk lamp reply"
+},
+{
+"id": "SX-153",
+"folder": "chat",
+"alt": "The laundry pickup slip"
+},
+{
+"id": "SX-163",
+"folder": "chat",
+"alt": "The waiting list lantern"
+},
+{
+"id": "SX-173",
+"folder": "chat",
+"alt": "The early courier confirmation"
+},
+{
+"id": "SX-183",
+"folder": "chat",
+"alt": "Twilight tutor s chalk tray"
+},
+{
+"id": "SX-193",
+"folder": "chat",
+"alt": "The answer in an evening train"
+},
+{
+"id": "SX-007",
+"folder": "cta",
+"alt": "A quiet place to talk"
+},
+{
+"id": "SX-017",
+"folder": "cta",
+"alt": "Fresh tea at the desk"
+},
+{
+"id": "SX-027",
+"folder": "cta",
+"alt": "Two chairs by the water"
+},
+{
+"id": "SX-037",
+"folder": "cta",
+"alt": "Walk in from the rain"
+},
+{
+"id": "SX-047",
+"folder": "cta",
+"alt": "The last open window"
+},
+{
+"id": "SX-057",
+"folder": "cta",
+"alt": "A seat in the shade"
+},
+{
+"id": "SX-066",
+"folder": "cta",
+"alt": "First light by the paddies"
+},
+{
+"id": "SX-076",
+"folder": "cta",
+"alt": "An open court"
+},
+{
+"id": "SX-086",
+"folder": "cta",
+"alt": "A table on the roof"
+},
+{
+"id": "SX-096",
+"folder": "cta",
+"alt": "One clear conversation"
+},
+{
+"id": "SX-107",
+"folder": "cta",
+"alt": "Step onto the courtyard"
+},
+{
+"id": "SX-117",
+"folder": "cta",
+"alt": "Workshop light on"
+},
+{
+"id": "SX-127",
+"folder": "cta",
+"alt": "The first seat on the morning launch"
+},
+{
+"id": "SX-137",
+"folder": "cta",
+"alt": "Under the frangipani veranda"
+},
+{
+"id": "SX-147",
+"folder": "cta",
+"alt": "Corner shop after rain"
+},
+{
+"id": "SX-157",
+"folder": "cta",
+"alt": "Pencil across a blank route map"
+},
+{
+"id": "SX-167",
+"folder": "cta",
+"alt": "Fresh cut cane chairs"
+},
+{
+"id": "SX-177",
+"folder": "cta",
+"alt": "Pull up to the studio window"
+},
+{
+"id": "SX-187",
+"folder": "cta",
+"alt": "Steps up to the bay window"
+},
+{
+"id": "SX-197",
+"folder": "cta",
+"alt": "The ferry ticket counter opens"
+},
+{
+"id": "SX-012",
+"folder": "dashboard",
+"alt": "Where every call lands"
+},
+{
+"id": "SX-028",
+"folder": "dashboard",
+"alt": "Exception tray"
+},
+{
+"id": "SX-048",
+"folder": "dashboard",
+"alt": "The record stays put"
+},
+{
+"id": "SX-058",
+"folder": "dashboard",
+"alt": "Morning review"
+},
+{
+"id": "SX-067",
+"folder": "dashboard",
+"alt": "A visible switchboard"
+},
+{
+"id": "SX-077",
+"folder": "dashboard",
+"alt": "The follow up column"
+},
+{
+"id": "SX-087",
+"folder": "dashboard",
+"alt": "Call notes in order"
+},
+{
+"id": "SX-097",
+"folder": "dashboard",
+"alt": "The callback tray"
+},
+{
+"id": "SX-008",
+"folder": "decorative",
+"alt": "Tamarind in the rain"
+},
+{
+"id": "SX-019",
+"folder": "decorative",
+"alt": "Clay cup and steam"
+},
+{
+"id": "SX-029",
+"folder": "decorative",
+"alt": "River fern cabinet"
+},
+{
+"id": "SX-038",
+"folder": "decorative",
+"alt": "One poppy against blue"
+},
+{
+"id": "SX-049",
+"folder": "decorative",
+"alt": "A frangipani fallen flat"
+},
+{
+"id": "SX-059",
+"folder": "decorative",
+"alt": "Monsoon leaf pair"
+},
+{
+"id": "SX-068",
+"folder": "decorative",
+"alt": "Bamboo shade"
+},
+{
+"id": "SX-078",
+"folder": "decorative",
+"alt": "Wild grass in backlight"
+},
+{
+"id": "SX-088",
+"folder": "decorative",
+"alt": "Sweet flag and river glass"
+},
+{
+"id": "SX-098",
+"folder": "decorative",
+"alt": "Hibiscus along the wall"
+},
+{
+"id": "SX-108",
+"folder": "decorative",
+"alt": "Jasmine knot"
+},
+{
+"id": "SX-118",
+"folder": "decorative",
+"alt": "Rain glass and aparajita"
+},
+{
+"id": "SX-128",
+"folder": "decorative",
+"alt": "New rain on a fern frond"
+},
+{
+"id": "SX-138",
+"folder": "decorative",
+"alt": "Coconut fiber in the wind"
+},
+{
+"id": "SX-148",
+"folder": "decorative",
+"alt": "Lily on a floating tile"
+},
+{
+"id": "SX-158",
+"folder": "decorative",
+"alt": "Flame of the forest cluster"
+},
+{
+"id": "SX-168",
+"folder": "decorative",
+"alt": "Mango panicle on an old stem"
+},
+{
+"id": "SX-178",
+"folder": "decorative",
+"alt": "Three dew seeds in a pod"
+},
+{
+"id": "SX-188",
+"folder": "decorative",
+"alt": "Grasshopper on a telephone leaf"
+},
+{
+"id": "SX-198",
+"folder": "decorative",
+"alt": "Monsoon lichen on terracotta"
+},
+{
+"id": "SX-006",
+"folder": "example",
+"alt": "The next appointment"
+},
+{
+"id": "SX-009",
+"folder": "example",
+"alt": "A site visit starts here"
+},
+{
+"id": "SX-020",
+"folder": "example",
+"alt": "The parent inquiry"
+},
+{
+"id": "SX-026",
+"folder": "example",
+"alt": "Reserved for tomorrow"
+},
+{
+"id": "SX-036",
+"folder": "example",
+"alt": "Checking rooms after dark"
+},
+{
+"id": "SX-046",
+"folder": "example",
+"alt": "The keys are ready"
+},
+{
+"id": "SX-056",
+"folder": "example",
+"alt": "That slot is still open"
+},
+{
+"id": "SX-065",
+"folder": "example",
+"alt": "A desk for enquiries"
+},
+{
+"id": "SX-075",
+"folder": "example",
+"alt": "The time card"
+},
+{
+"id": "SX-085",
+"folder": "example",
+"alt": "When the doorbell rings"
+},
+{
+"id": "SX-095",
+"folder": "example",
+"alt": "A visit at half past"
+},
+{
+"id": "SX-106",
+"folder": "example",
+"alt": "Call during a consultation"
+},
+{
+"id": "SX-116",
+"folder": "example",
+"alt": "The sunday site visit"
+},
+{
+"id": "SX-126",
+"folder": "example",
+"alt": "Open admissions desk"
+},
+{
+"id": "SX-136",
+"folder": "example",
+"alt": "The showroom before opening"
+},
+{
+"id": "SX-146",
+"folder": "example",
+"alt": "The clinic reminder before sunset"
+},
+{
+"id": "SX-156",
+"folder": "example",
+"alt": "The showroom quote callback"
+},
+{
+"id": "SX-166",
+"folder": "example",
+"alt": "Tuition parent at the gate"
+},
+{
+"id": "SX-176",
+"folder": "example",
+"alt": "The guesthouse late arrival"
+},
+{
+"id": "SX-186",
+"folder": "example",
+"alt": "An answer at the garden center"
+},
+{
+"id": "SX-196",
+"folder": "example",
+"alt": "The evening follow up on a veranda"
+},
+{
+"id": "SX-001",
+"folder": "hero",
+"alt": "The river keeps moving"
+},
+{
+"id": "SX-010",
+"folder": "hero",
+"alt": "Before the bazaar opens"
+},
+{
+"id": "SX-018",
+"folder": "hero",
+"alt": "Tram at the crossroads"
+},
+{
+"id": "SX-021",
+"folder": "hero",
+"alt": "Rain ends at the landing"
+},
+{
+"id": "SX-031",
+"folder": "hero",
+"alt": "River grass at the fork"
+},
+{
+"id": "SX-041",
+"folder": "hero",
+"alt": "Across the red earth"
+},
+{
+"id": "SX-051",
+"folder": "hero",
+"alt": "Afternoon above the city"
+},
+{
+"id": "SX-070",
+"folder": "hero",
+"alt": "Dawn over the brick road"
+},
+{
+"id": "SX-080",
+"folder": "hero",
+"alt": "Clouds over the rail yard"
+},
+{
+"id": "SX-090",
+"folder": "hero",
+"alt": "A market day by the pond"
+},
+{
+"id": "SX-100",
+"folder": "hero",
+"alt": "Beneath a weather break"
+},
+{
+"id": "SX-101",
+"folder": "hero",
+"alt": "First ferry to the working shore"
+},
+{
+"id": "SX-111",
+"folder": "hero",
+"alt": "The tram between two canopies"
+},
+{
+"id": "SX-121",
+"folder": "hero",
+"alt": "Bridge where the roads meet"
+},
+{
+"id": "SX-131",
+"folder": "hero",
+"alt": "Banyan over the repair district"
+},
+{
+"id": "SX-141",
+"folder": "hero",
+"alt": "Haldia at first shift"
+},
+{
+"id": "SX-151",
+"folder": "hero",
+"alt": "The shade of the morning bazaar"
+},
+{
+"id": "SX-161",
+"folder": "hero",
+"alt": "Late train under the overbridge"
+},
+{
+"id": "SX-171",
+"folder": "hero",
+"alt": "Across the rice paddies to town"
+},
+{
+"id": "SX-181",
+"folder": "hero",
+"alt": "The little newspaper boat"
+},
+{
+"id": "SX-191",
+"folder": "hero",
+"alt": "After the cyclists cross"
+},
+{
+"id": "SX-005",
+"folder": "process",
+"alt": "The handoff table"
+},
+{
+"id": "SX-015",
+"folder": "process",
+"alt": "Working chalkline"
+},
+{
+"id": "SX-025",
+"folder": "process",
+"alt": "Bench test at noon"
+},
+{
+"id": "SX-035",
+"folder": "process",
+"alt": "The test call"
+},
+{
+"id": "SX-040",
+"folder": "process",
+"alt": "The route map"
+},
+{
+"id": "SX-045",
+"folder": "process",
+"alt": "Check then close"
+},
+{
+"id": "SX-055",
+"folder": "process",
+"alt": "Field notes from the workshop"
+},
+{
+"id": "SX-064",
+"folder": "process",
+"alt": "Mark the first route"
+},
+{
+"id": "SX-074",
+"folder": "process",
+"alt": "The maintenance notebook"
+},
+{
+"id": "SX-084",
+"folder": "process",
+"alt": "Learn from a call"
+},
+{
+"id": "SX-094",
+"folder": "process",
+"alt": "Design the first pass"
+},
+{
+"id": "SX-105",
+"folder": "process",
+"alt": "The fan belt test"
+},
+{
+"id": "SX-115",
+"folder": "process",
+"alt": "Ceramic tile samples"
+},
+{
+"id": "SX-125",
+"folder": "process",
+"alt": "Paper folding gauge"
+},
+{
+"id": "SX-135",
+"folder": "process",
+"alt": "Pattern cutter checks the grain"
+},
+{
+"id": "SX-145",
+"folder": "process",
+"alt": "The prototype doorbell"
+},
+{
+"id": "SX-155",
+"folder": "process",
+"alt": "Dry run for the desk clock"
+},
+{
+"id": "SX-165",
+"folder": "process",
+"alt": "Rocking chair tack test"
+},
+{
+"id": "SX-175",
+"folder": "process",
+"alt": "Meter reader at the water valve"
+},
+{
+"id": "SX-185",
+"folder": "process",
+"alt": "The timing chime rehearsal"
+},
+{
+"id": "SX-195",
+"folder": "process",
+"alt": "A test ring during traffic"
+},
+{
+"id": "SX-110",
+"folder": "reception",
+"alt": "Two keys left out"
+},
+{
+"id": "SX-120",
+"folder": "reception",
+"alt": "Waiting room water cup"
+},
+{
+"id": "SX-130",
+"folder": "reception",
+"alt": "Last table available"
+},
+{
+"id": "SX-140",
+"folder": "reception",
+"alt": "Reception desk across a rain courtyard"
+},
+{
+"id": "SX-150",
+"folder": "reception",
+"alt": "A day hotel keys stay organized"
+},
+{
+"id": "SX-160",
+"folder": "reception",
+"alt": "Appointment board seen obliquely"
+},
+{
+"id": "SX-170",
+"folder": "reception",
+"alt": "The clean white cord"
+},
+{
+"id": "SX-180",
+"folder": "reception",
+"alt": "The front desk service window"
+},
+{
+"id": "SX-190",
+"folder": "reception",
+"alt": "Hotel wake up before dawn"
+},
+{
+"id": "SX-200",
+"folder": "reception",
+"alt": "The morning desk without a queue"
+},
+{
+"id": "SX-002",
+"folder": "voice",
+"alt": "The first ring"
+},
+{
+"id": "SX-013",
+"folder": "voice",
+"alt": "The conversation continues"
+},
+{
+"id": "SX-022",
+"folder": "voice",
+"alt": "Repair bench ring"
+},
+{
+"id": "SX-032",
+"folder": "voice",
+"alt": "For the first visitor"
+},
+{
+"id": "SX-042",
+"folder": "voice",
+"alt": "Listen first"
+},
+{
+"id": "SX-052",
+"folder": "voice",
+"alt": "A ring near the spice jars"
+},
+{
+"id": "SX-061",
+"folder": "voice",
+"alt": "The phone in the old office"
+},
+{
+"id": "SX-071",
+"folder": "voice",
+"alt": "The caller comes first"
+},
+{
+"id": "SX-081",
+"folder": "voice",
+"alt": "Off the hook at the counter"
+},
+{
+"id": "SX-091",
+"folder": "voice",
+"alt": "Call while the clay is wet"
+},
+{
+"id": "SX-102",
+"folder": "voice",
+"alt": "The railway kiosk picks up"
+},
+{
+"id": "SX-112",
+"folder": "voice",
+"alt": "The tailor s worktable rings"
+},
+{
+"id": "SX-122",
+"folder": "voice",
+"alt": "The rooftop telephone line"
+},
+{
+"id": "SX-132",
+"folder": "voice",
+"alt": "The contact test oscillator"
+},
+{
+"id": "SX-142",
+"folder": "voice",
+"alt": "The courtyard caller"
+},
+{
+"id": "SX-152",
+"folder": "voice",
+"alt": "Voice at the bicycle counter"
+},
+{
+"id": "SX-162",
+"folder": "voice",
+"alt": "Bread orders before sunrise"
+},
+{
+"id": "SX-172",
+"folder": "voice",
+"alt": "The handset helps in the courtyard"
+},
+{
+"id": "SX-182",
+"folder": "voice",
+"alt": "Call through the open kitchen door"
+},
+{
+"id": "SX-192",
+"folder": "voice",
+"alt": "The raincoat and the return call"
+},
+{
+"id": "SX-016",
+"folder": "website",
+"alt": "The open door"
+},
+{
+"id": "SX-030",
+"folder": "website",
+"alt": "A window you can read"
+},
+{
+"id": "SX-039",
+"folder": "website",
+"alt": "The useful storefront"
+},
+{
+"id": "SX-050",
+"folder": "website",
+"alt": "Opening a workshop to the street"
+},
+{
+"id": "SX-060",
+"folder": "website",
+"alt": "Signs of a useful business"
+},
+{
+"id": "SX-069",
+"folder": "website",
+"alt": "Propped open by a brick"
+},
+{
+"id": "SX-079",
+"folder": "website",
+"alt": "More than a brochure rack"
+},
+{
+"id": "SX-089",
+"folder": "website",
+"alt": "Glass trade counter"
+},
+{
+"id": "SX-099",
+"folder": "website",
+"alt": "The way in is obvious"
+},
+{
+"id": "SX-109",
+"folder": "website",
+"alt": "Porch on a pocket screen"
+},
+{
+"id": "SX-119",
+"folder": "website",
+"alt": "The shopfront hierarchy"
+},
+{
+"id": "SX-129",
+"folder": "website",
+"alt": "The fold seen at two sizes"
+},
+{
+"id": "SX-139",
+"folder": "website",
+"alt": "Booking steps in the palm"
+},
+{
+"id": "SX-149",
+"folder": "website",
+"alt": "The market stall map"
+},
+{
+"id": "SX-159",
+"folder": "website",
+"alt": "A landing page at the bus stop"
+},
+{
+"id": "SX-169",
+"folder": "website",
+"alt": "From street inquiry to web page"
+},
+{
+"id": "SX-179",
+"folder": "website",
+"alt": "The contact panel under sun"
+},
+{
+"id": "SX-189",
+"folder": "website",
+"alt": "The repair quote on a small screen"
+},
+{
+"id": "SX-199",
+"folder": "website",
+"alt": "Local hours in one quiet view"
+},
+{
+"id": "SX-004",
+"folder": "workflow",
+"alt": "From desk to dispatch"
+},
+{
+"id": "SX-011",
+"folder": "workflow",
+"alt": "The sluice gate"
+},
+{
+"id": "SX-024",
+"folder": "workflow",
+"alt": "Keeping the books straight"
+},
+{
+"id": "SX-033",
+"folder": "workflow",
+"alt": "Between two platforms"
+},
+{
+"id": "SX-044",
+"folder": "workflow",
+"alt": "Trellis junction"
+},
+{
+"id": "SX-054",
+"folder": "workflow",
+"alt": "Break the queue"
+},
+{
+"id": "SX-063",
+"folder": "workflow",
+"alt": "Marsh locks"
+},
+{
+"id": "SX-073",
+"folder": "workflow",
+"alt": "Routing in the rain"
+},
+{
+"id": "SX-083",
+"folder": "workflow",
+"alt": "A network without waiting"
+},
+{
+"id": "SX-093",
+"folder": "workflow",
+"alt": "The back room runs smoothly"
+},
+{
+"id": "SX-104",
+"folder": "workflow",
+"alt": "The monsoon sluice"
+},
+{
+"id": "SX-114",
+"folder": "workflow",
+"alt": "Switchyard turnout"
+},
+{
+"id": "SX-124",
+"folder": "workflow",
+"alt": "The brass chute junction"
+},
+{
+"id": "SX-134",
+"folder": "workflow",
+"alt": "Canal locks for customer handoffs"
+},
+{
+"id": "SX-144",
+"folder": "workflow",
+"alt": "Three couriers at the concourse"
+},
+{
+"id": "SX-154",
+"folder": "workflow",
+"alt": "The saturday book drop"
+},
+{
+"id": "SX-164",
+"folder": "workflow",
+"alt": "Sorting baskets in the packing shed"
+},
+{
+"id": "SX-174",
+"folder": "workflow",
+"alt": "Color coded archive trolleys"
+},
+{
+"id": "SX-184",
+"folder": "workflow",
+"alt": "Signal across the workshop roofs"
+},
+{
+"id": "SX-194",
+"folder": "workflow",
+"alt": "The post office tray mosaic"
+}
+]
